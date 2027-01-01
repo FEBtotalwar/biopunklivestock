@@ -5,11 +5,13 @@
   <packageId>feb.biopunklivestock</packageId>
   <supportedVersions>
     <li>1.6</li>
+    <li>1.7</li>
   </supportedVersions>
   <description>Feral and domestic animals bio-engineered for industrial (and post-apocalyptic) uses.
-v 1.0.3
-- Stopped wild gutterhogs from digging up items to prevent pawns from constantly running to retrieve them;
-- Added compatibility with A Dog Said 2: Animal Prosthetics.</description>
+v 1.0.4
+- Fixed a console error when only Biotech DLC is loaded
+- General patch restructuring
+  </description>
   <modDependencies>
     <li>
       <packageId>OskarPotocki.VanillaFactionsExpanded.Core</packageId>

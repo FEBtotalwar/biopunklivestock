@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Patch>
+<Operation Class="PatchOperationAdd">
+<xpath>/Defs/BiomeDef[defName="AridShrubland" or defName="Desert" or defName="ExtremeDesert" or defName="TemperateForest" or defName="BorealForest" or defName="TemperateSwamp" or defName="ColdBog" or defName="Tundra"]/allowedPackAnimals</xpath>
+<value><li>FEB_Ferrohorn</li></value>
+</Operation>
+</Patch>
